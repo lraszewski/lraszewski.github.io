@@ -52,6 +52,10 @@ nav i {
     margin-right: 0.4rem;
 }
 
+summary {
+    cursor: pointer;
+}
+
 .publication h3 {
     margin-bottom: 0;
 }
